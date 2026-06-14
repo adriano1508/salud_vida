@@ -1,0 +1,24 @@
+{
+  "name": "salud_vida",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Proyecto educativo de arquitectura de microservicios para salud.",
+  "scripts": {
+    "start:all": "node scripts/start-all.js",
+    "stop:ports": "node scripts/stop-ports.js",
+    "install:angular": "node scripts/angular-command.js install",
+    "start:angular": "node scripts/angular-command.js start",
+    "build:angular": "node scripts/angular-command.js build",
+    "start:gateway": "node apps/gateway/server.js",
+    "start:citas": "node services/citas/server.js",
+    "start:historial": "node services/historial/server.js",
+    "start:farmacia": "node services/farmacia/server.js"
+  },
+  "keywords": [
+    "salud",
+    "microservicios",
+    "api-gateway",
+    "nodejs"
+  ],
+  "license": "MIT"
+}

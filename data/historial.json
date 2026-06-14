@@ -1,0 +1,30 @@
+{
+  "historiales": [
+    {
+      "id": 1,
+      "pacienteId": 101,
+      "documento": "00000000",
+      "paciente": "Paciente demo",
+      "diagnostico": "Control preventivo",
+      "tratamiento": "Seguimiento mensual",
+      "notas": "Paciente estable. Se recomienda control de presion arterial.",
+      "creadoEn": "2026-06-13T00:00:00.000Z"
+    }
+  ],
+  "reportes": [
+    {
+      "id": 1781407097407,
+      "codigo": "SV-00001-2026",
+      "historialId": 1,
+      "paciente": "Paciente demo",
+      "documento": "00000000",
+      "correoPaciente": "paciente@correo.com",
+      "diagnostico": "Control preventivo",
+      "tratamiento": "Seguimiento mensual",
+      "notas": "Paciente estable. Se recomienda control de presion arterial.",
+      "entregaMedicamento": null,
+      "estado": "pendiente_recojo",
+      "emitidoEn": "2026-06-14T03:18:17.408Z"
+    }
+  ]
+}

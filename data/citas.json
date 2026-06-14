@@ -1,0 +1,94 @@
+{
+  "sedes": [
+    "H.I. Los Olivos",
+    "H. San Miguel",
+    "H.I. Comas"
+  ],
+  "especialidades": [
+    "Medicina general",
+    "Medicina interna",
+    "Medicina familiar",
+    "Ginecologia y obstetricia",
+    "Pediatria",
+    "Traumatologia",
+    "Cardiologia",
+    "Neurologia",
+    "Dermatologia",
+    "Oftalmologia",
+    "Otorrinolaringologia",
+    "Gastroenterologia",
+    "Endocrinologia",
+    "Neumologia",
+    "Urologia",
+    "Nefrologia",
+    "Psiquiatria",
+    "Psicologia",
+    "Odontologia",
+    "Nutricion",
+    "Laboratorio clinico",
+    "Radiologia",
+    "Ecografia",
+    "Emergencia"
+  ],
+  "categoriasEspecialidades": [
+    {
+      "categoria": "Atencion primaria",
+      "especialidades": [
+        "Medicina general",
+        "Medicina interna",
+        "Medicina familiar",
+        "Pediatria",
+        "Ginecologia y obstetricia"
+      ]
+    },
+    {
+      "categoria": "Especialidades medicas",
+      "especialidades": [
+        "Cardiologia",
+        "Neurologia",
+        "Dermatologia",
+        "Gastroenterologia",
+        "Endocrinologia",
+        "Neumologia",
+        "Nefrologia",
+        "Urologia",
+        "Psiquiatria"
+      ]
+    },
+    {
+      "categoria": "Especialidades quirurgicas y apoyo",
+      "especialidades": [
+        "Traumatologia",
+        "Oftalmologia",
+        "Otorrinolaringologia",
+        "Odontologia",
+        "Nutricion",
+        "Psicologia"
+      ]
+    },
+    {
+      "categoria": "Diagnostico y emergencia",
+      "especialidades": [
+        "Laboratorio clinico",
+        "Radiologia",
+        "Ecografia",
+        "Emergencia"
+      ]
+    }
+  ],
+  "capacidadNormal": 30,
+  "capacidadEmergenciaGrave": 10,
+  "citas": [
+    {
+      "id": 1,
+      "paciente": "Paciente demo",
+      "documento": "00000000",
+      "telefono": "999999999",
+      "sede": "H.I. Los Olivos",
+      "especialidad": "Medicina general",
+      "tipoAtencion": "normal",
+      "estado": "cancelada",
+      "creadaEn": "2026-06-13T00:00:00.000Z"
+    }
+  ]
+}

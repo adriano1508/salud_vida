@@ -1,0 +1,14 @@
+services:
+  salud-vida:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: salud_vida_app
+    ports:
+      - "3000:3000"
+      - "4001:4001"
+      - "4002:4002"
+      - "4003:4003"
+    volumes:
+      - ./data:/app/data
+    restart: unless-stopped
